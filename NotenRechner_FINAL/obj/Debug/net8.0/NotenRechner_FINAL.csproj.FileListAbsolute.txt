@@ -1,0 +1,17 @@
+C:\Users\faruk\source\repos\NotenRechner_FINAL\NotenRechner_FINAL\bin\Debug\net8.0\NotenRechner_FINAL.exe
+C:\Users\faruk\source\repos\NotenRechner_FINAL\NotenRechner_FINAL\bin\Debug\net8.0\NotenRechner_FINAL.deps.json
+C:\Users\faruk\source\repos\NotenRechner_FINAL\NotenRechner_FINAL\bin\Debug\net8.0\NotenRechner_FINAL.runtimeconfig.json
+C:\Users\faruk\source\repos\NotenRechner_FINAL\NotenRechner_FINAL\bin\Debug\net8.0\NotenRechner_FINAL.dll
+C:\Users\faruk\source\repos\NotenRechner_FINAL\NotenRechner_FINAL\bin\Debug\net8.0\NotenRechner_FINAL.pdb
+C:\Users\faruk\source\repos\NotenRechner_FINAL\NotenRechner_FINAL\bin\Debug\net8.0\LiteDB.dll
+C:\Users\faruk\source\repos\NotenRechner_FINAL\NotenRechner_FINAL\obj\Debug\net8.0\NotenRechner_FINAL.csproj.AssemblyReference.cache
+C:\Users\faruk\source\repos\NotenRechner_FINAL\NotenRechner_FINAL\obj\Debug\net8.0\NotenRechner_FINAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\faruk\source\repos\NotenRechner_FINAL\NotenRechner_FINAL\obj\Debug\net8.0\NotenRechner_FINAL.AssemblyInfoInputs.cache
+C:\Users\faruk\source\repos\NotenRechner_FINAL\NotenRechner_FINAL\obj\Debug\net8.0\NotenRechner_FINAL.AssemblyInfo.cs
+C:\Users\faruk\source\repos\NotenRechner_FINAL\NotenRechner_FINAL\obj\Debug\net8.0\NotenRechner_FINAL.csproj.CoreCompileInputs.cache
+C:\Users\faruk\source\repos\NotenRechner_FINAL\NotenRechner_FINAL\obj\Debug\net8.0\NotenRec.848E7A09.Up2Date
+C:\Users\faruk\source\repos\NotenRechner_FINAL\NotenRechner_FINAL\obj\Debug\net8.0\NotenRechner_FINAL.dll
+C:\Users\faruk\source\repos\NotenRechner_FINAL\NotenRechner_FINAL\obj\Debug\net8.0\refint\NotenRechner_FINAL.dll
+C:\Users\faruk\source\repos\NotenRechner_FINAL\NotenRechner_FINAL\obj\Debug\net8.0\NotenRechner_FINAL.pdb
+C:\Users\faruk\source\repos\NotenRechner_FINAL\NotenRechner_FINAL\obj\Debug\net8.0\NotenRechner_FINAL.genruntimeconfig.cache
+C:\Users\faruk\source\repos\NotenRechner_FINAL\NotenRechner_FINAL\obj\Debug\net8.0\ref\NotenRechner_FINAL.dll

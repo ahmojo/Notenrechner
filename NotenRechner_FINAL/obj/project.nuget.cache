@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "/JwfQc6pkAw=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\faruk\\source\\repos\\NotenRechner_FINAL\\NotenRechner_FINAL\\NotenRechner_FINAL.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\faruk\\.nuget\\packages\\litedb\\5.0.21\\litedb.5.0.21.nupkg.sha512",
+    "C:\\Users\\faruk\\.nuget\\packages\\system.buffers\\4.5.1\\system.buffers.4.5.1.nupkg.sha512"
+  ],
+  "logs": []
+}
